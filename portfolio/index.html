@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Indhu B — B.Tech Student & Aspiring Software Developer. Explore projects in Python, Java, and Web Development.">
+  <title>Indhu B | Personal Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Typography (Google Fonts with clean system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- =========================================================
+       NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand">
+        <span class="brand-badge" aria-hidden="true">IB</span>
+        <span class="brand-name">Indhu B<span class="accent-dot">.</span></span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle dark and light theme"
+          title="Switch Light / Dark Mode"
+        >
+          <!-- Sun icon (visible in Dark Mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon icon (visible in Light Mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: HOME / HERO
+         ========================================================= -->
+    <section class="hero section" id="home">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="glow-orb orb-indigo"></div>
+        <div class="glow-orb orb-cyan"></div>
+        <div class="grid-overlay"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="hero-eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            B.Tech Student &bull; Open to Learning &amp; Opportunities
+          </span>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Indhu B</span>
+          </h1>
+
+          <p class="hero-tagline">
+            Aspiring Software Developer | Exploring Python, Java &amp; Modern Web Engineering
+          </p>
+
+          <p class="hero-intro">
+            I am a B.Tech undergraduate passionate about technology, structured problem-solving,
+            and building practical software applications that make everyday campus and personal workflows simpler.
+          </p>
+
+          <!-- Required Action Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="hero-socials" aria-label="Social Media Links">
+            <a href="https://github.com/indhu-123-c" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Indhu B GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/indhu-b-45a64443b/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Indhu B LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="mailto:indhub568@gmail.com" class="social-pill" aria-label="Email Indhu B">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Photograph -->
+        <div class="hero-media reveal">
+          <div class="avatar-wrapper">
+            <div class="avatar-ring" aria-hidden="true"></div>
+            <!-- Replace assets/images/profile.jpg with your actual photograph -->
+            <img
+              src="assets/images/profile.jpg"
+              alt="Profile photograph of Indhu B"
+              class="avatar-img"
+              width="360"
+              height="360"
+            >
+            <div class="floating-badge badge-top">B.Tech Undergraduate</div>
+            <div class="floating-badge badge-bottom">Python &bull; Java &bull; Web</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: ABOUT ME
+         ========================================================= -->
+    <section class="section section-surface" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">About Me</span>
+          <h2 class="section-title">Curious Mind. Consistent Builder.</h2>
+          <p class="section-subtitle">
+            A B.Tech student focused on strengthening programming fundamentals and building real-world software.
+          </p>
+        </div>
+
+        <div class="about-layout">
+          <article class="card about-story reveal">
+            <h3>Hello, I'm Indhu B</h3>
+            <p>
+              I am a B.Tech student with a genuine interest in technology, software design, and programming.
+              I enjoy breaking down real-life problems—from college workflow bottlenecks to personal health
+              reminders—and turning them into clean, reliable digital solutions.
+            </p>
+            <p>
+              Through hands-on projects in Python, Java, and core web technologies, I am continuously
+              improving how I write readable code, design intuitive interfaces, and collaborate with version
+              control tools like Git and GitHub.
+            </p>
+          </article>
+
+          <div class="about-pillars">
+            <article class="card pillar-card reveal">
+              <h4>Educational Background</h4>
+              <p>Pursuing a Bachelor of Technology (B.Tech) degree with a focus on computer science fundamentals and software engineering.</p>
+            </article>
+
+            <article class="card pillar-card reveal">
+              <h4>Technical Interests</h4>
+              <p>Software development, web application design, Python &amp; Java programming, and practical utility applications.</p>
+            </article>
+
+            <article class="card pillar-card reveal">
+              <h4>Personal Strengths</h4>
+              <p>Strong curiosity, adaptability, disciplined problem-solving, and a positive approach to continuous feedback.</p>
+            </article>
+
+            <article class="card pillar-card reveal">
+              <h4>Learning Goals &amp; Ambitions</h4>
+              <p>Master core data structures, build full-stack applications, and contribute as a skilled developer in a growth-driven engineering team.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: TECHNICAL SKILLS
+         Note: Visual indicators reflect core focus areas only—no
+         invented proficiency percentages.
+         ========================================================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Technical Skills</span>
+          <h2 class="section-title">Core Programming Languages</h2>
+          <p class="section-subtitle">
+            Languages I actively study and apply across academic coursework and personal projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Card: Python -->
+          <article class="card skill-card reveal">
+            <div class="skill-head">
+              <img src="assets/icons/python.svg" alt="Python icon" class="skill-icon" width="56" height="56">
+              <div>
+                <h3 class="skill-title">Python</h3>
+                <span class="skill-tag">Core Language</span>
+              </div>
+            </div>
+
+            <p class="skill-desc">
+              Used for structured problem-solving, scripting logic, and building utility-focused application workflows.
+            </p>
+
+            <!-- Visual Indicator (Focus Areas — no invented proficiency scores) -->
+            <div class="skill-indicator" aria-label="Python focus areas">
+              <div class="indicator-header">
+                <span>Active Focus Areas</span>
+                <span class="indicator-pill">In Practice</span>
+              </div>
+              <div class="indicator-segments" aria-hidden="true">
+                <span class="segment active"></span>
+                <span class="segment active"></span>
+                <span class="segment active"></span>
+                <span class="segment"></span>
+              </div>
+              <ul class="skill-topics">
+                <li>Syntax &amp; Logic</li>
+                <li>Functions &amp; Modules</li>
+                <li>Problem Solving</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Skill Card: Java -->
+          <article class="card skill-card reveal">
+            <div class="skill-head">
+              <img src="assets/icons/java.svg" alt="Java icon" class="skill-icon" width="56" height="56">
+              <div>
+                <h3 class="skill-title">Java</h3>
+                <span class="skill-tag">Core Language</span>
+              </div>
+            </div>
+
+            <p class="skill-desc">
+              Practiced for object-oriented programming concepts, application structure, and core software fundamentals.
+            </p>
+
+            <!-- Visual Indicator (Focus Areas — no invented proficiency scores) -->
+            <div class="skill-indicator" aria-label="Java focus areas">
+              <div class="indicator-header">
+                <span>Active Focus Areas</span>
+                <span class="indicator-pill">In Practice</span>
+              </div>
+              <div class="indicator-segments" aria-hidden="true">
+                <span class="segment active"></span>
+                <span class="segment active"></span>
+                <span class="segment active"></span>
+                <span class="segment"></span>
+              </div>
+              <ul class="skill-topics">
+                <li>OOP Principles</li>
+                <li>Classes &amp; Objects</li>
+                <li>Core Syntax</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: PROJECTS
+         EDITING GUIDE: Replace href="#" and remove data-placeholder="true"
+         when your project repository or live demo links are ready.
+         ========================================================= -->
+    <section class="section section-surface" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Featured Work</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Click any card's <strong>Project Details</strong> button to inspect highlights, or explore links below.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filter -->
+        <div class="project-filters reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="web">Web</button>
+          <button type="button" class="filter-btn" data-filter="app">Application</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Smart College Permission System -->
+          <article
+            class="card project-card reveal"
+            data-category="web"
+            data-title="Smart College Permission System"
+            data-summary="A digital workflow platform designed to simplify how college students submit leave or event permissions and how faculty review, approve, and track requests without paper delays."
+            data-tech="HTML5, CSS3, JavaScript, Python"
+            data-highlights="Structured student request submission|Clear faculty review and status tracking|Clean, mobile-friendly campus interface"
+          >
+            <div class="project-banner banner-1">
+              <span class="project-type">Web System</span>
+              <span class="project-num">01</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Smart College Permission System</h3>
+              <p class="project-desc">
+                Streamlines student permission requests and faculty approvals with an organized digital workflow,
+                replacing manual paper forms on campus.
+              </p>
+              <div class="tech-list">
+                <span class="tech-chip">HTML5</span>
+                <span class="tech-chip">CSS3</span>
+                <span class="tech-chip">JavaScript</span>
+                <span class="tech-chip">Python</span>
+              </div>
+              <div class="project-links">
+                <!-- EDITABLE: Replace # with your GitHub repository URL -->
+                <a href="#" class="btn btn-sm btn-outline" data-placeholder="true" data-label="Smart College Permission System GitHub Repository">
+                  GitHub Repo
+                </a>
+                <!-- EDITABLE: Replace # with your Live Demo URL -->
+                <a href="#" class="btn btn-sm btn-primary" data-placeholder="true" data-label="Smart College Permission System Live Demo">
+                  Live Demo
+                </a>
+                <button type="button" class="btn btn-sm btn-ghost project-details-btn">
+                  Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Smart Medicine Reminder Application -->
+          <article
+            class="card project-card reveal"
+            data-category="app"
+            data-title="Smart Medicine Reminder Application"
+            data-summary="An intuitive reminder application created to help users schedule daily medication times, receive timely alerts, and keep track of completed doses reliably."
+            data-tech="Java, Python, UI Design"
+            data-highlights="Organized daily dosage schedules|Clear reminder notifications for timely intake|Simple, accessible design for all age groups"
+          >
+            <div class="project-banner banner-2">
+              <span class="project-type">Utility App</span>
+              <span class="project-num">02</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Smart Medicine Reminder Application</h3>
+              <p class="project-desc">
+                Helps patients and families manage daily medication schedules with clear dosage tracking
+                and timely reminder alerts.
+              </p>
+              <div class="tech-list">
+                <span class="tech-chip">Java</span>
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">Application Logic</span>
+              </div>
+              <div class="project-links">
+                <!-- EDITABLE: Replace # with your GitHub repository URL -->
+                <a href="#" class="btn btn-sm btn-outline" data-placeholder="true" data-label="Smart Medicine Reminder GitHub Repository">
+                  GitHub Repo
+                </a>
+                <!-- EDITABLE: Replace # with your Live Demo URL -->
+                <a href="#" class="btn btn-sm btn-primary" data-placeholder="true" data-label="Smart Medicine Reminder Live Demo">
+                  Live Demo
+                </a>
+                <button type="button" class="btn btn-sm btn-ghost project-details-btn">
+                  Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Personal Portfolio Website -->
+          <article
+            class="card project-card reveal"
+            data-category="web"
+            data-title="Personal Portfolio Website"
+            data-summary="A responsive developer portfolio built from scratch using pure HTML5, CSS3, and Vanilla JavaScript—featuring Light/Dark themes, scroll-reveal animations, interactive project filtering, and accessible form validation."
+            data-tech="HTML5, CSS3, Vanilla JavaScript, GitHub Pages"
+            data-highlights="Zero external frameworks for fast load times|Responsive layout across desktop, tablet, and mobile|Light and dark mode saved with localStorage"
+          >
+            <div class="project-banner banner-3">
+              <span class="project-type">Portfolio</span>
+              <span class="project-num">03</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">
+                Built purely with HTML5, CSS3, and Vanilla JavaScript to present my skills, projects,
+                education, and contact links to recruiters.
+              </p>
+              <div class="tech-list">
+                <span class="tech-chip">HTML5</span>
+                <span class="tech-chip">CSS3</span>
+                <span class="tech-chip">Vanilla JS</span>
+                <span class="tech-chip">GitHub Pages</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/indhu-123-c/indhu-portfolio" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  GitHub Repo
+                </a>
+                <a href="https://indhu-123-c.github.io/indhu-portfolio/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  Live Demo
+                </a>
+                <button type="button" class="btn btn-sm btn-ghost project-details-btn">
+                  Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: EDUCATION TIMELINE
+         EDITING GUIDE: Replace the bracketed placeholders below with
+         your exact college name, branch, and academic year.
+         ========================================================= -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Education</span>
+          <h2 class="section-title">Academic Timeline</h2>
+          <p class="section-subtitle">
+            My undergraduate engineering journey and core academic focus.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <!-- EDITABLE: Academic Year -->
+                <span class="timeline-year">[Academic Year, e.g., 2025 – 2029]</span>
+                <span class="timeline-badge">Undergraduate</span>
+              </div>
+
+              <h3>Bachelor of Technology (B.Tech)</h3>
+
+              <!-- EDITABLE: College Name & Branch -->
+              <dl class="edu-fields">
+                <div class="edu-row">
+                  <dt>College Name:</dt>
+                  <dd>[Edit College Name Here]</dd>
+                </div>
+                <div class="edu-row">
+                  <dt>Branch:</dt>
+                  <dd>[Edit B.Tech Branch Here]</dd>
+                </div>
+                <div class="edu-row">
+                  <dt>Academic Year:</dt>
+                  <dd>[Edit Academic Year Here]</dd>
+                </div>
+              </dl>
+
+              <p class="timeline-note">
+                Building a strong foundation in programming, problem-solving, software design,
+                and collaborative project development.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: CERTIFICATIONS AND ACHIEVEMENTS
+         EDITING GUIDE: Duplicate or edit these template cards as you
+         complete new certificates, workshops, or courses.
+         ========================================================= -->
+    <section class="section section-surface" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Credentials</span>
+          <h2 class="section-title">Certifications &amp; Achievements</h2>
+          <p class="section-subtitle">
+            Dedicated space to showcase verified certificates, workshops, achievements, and completed courses.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- Template 1: Certificates -->
+          <article class="card achievement-card reveal">
+            <span class="ach-category">Certificates</span>
+            <h3>Technical Certificate Slot</h3>
+            <p>
+              Add the certificate title, issuing organization, completion date, and verification link here.
+            </p>
+            <a href="#" class="ach-link" data-placeholder="true" data-label="Technical Certificate Link">
+              Add Certificate Link &rarr;
+            </a>
+          </article>
+
+          <!-- Template 2: Achievements -->
+          <article class="card achievement-card reveal">
+            <span class="ach-category">Achievements</span>
+            <h3>Competition / Recognition Slot</h3>
+            <p>
+              Highlight hackathons, coding contests, academic honors, or project showcase recognitions here.
+            </p>
+            <a href="#" class="ach-link" data-placeholder="true" data-label="Achievement Details Link">
+              Add Achievement Details &rarr;
+            </a>
+          </article>
+
+          <!-- Template 3: Workshops -->
+          <article class="card achievement-card reveal">
+            <span class="ach-category">Workshops</span>
+            <h3>Hands-On Workshop Slot</h3>
+            <p>
+              Document technical bootcamps, seminar participations, and practical engineering workshops here.
+            </p>
+            <a href="#" class="ach-link" data-placeholder="true" data-label="Workshop Certificate Link">
+              Add Workshop Link &rarr;
+            </a>
+          </article>
+
+          <!-- Template 4: Completed Courses -->
+          <article class="card achievement-card reveal">
+            <span class="ach-category">Completed Courses</span>
+            <h3>Online Coursework Slot</h3>
+            <p>
+              List completed courses in Python, Java, Web Development, or Data Structures with credential URLs.
+            </p>
+            <a href="#" class="ach-link" data-placeholder="true" data-label="Course Credential Link">
+              Add Course Credential &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: CONTACT ME
+         ========================================================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Contact Me</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Reach out directly via email or social profiles, or validate your message using the form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Links -->
+          <div class="contact-info reveal">
+            <h3>Direct Contact Information</h3>
+            <p class="contact-lead">
+              Always open to connecting with recruiters, fellow students, and software engineering mentors.
+            </p>
+
+            <div class="contact-list">
+              <a href="mailto:indhub568@gmail.com" class="card contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">indhub568@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/indhu-b-45a64443b/" target="_blank" rel="noopener noreferrer" class="card contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">linkedin.com/in/indhu-b-45a64443b</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/indhu-123-c" target="_blank" rel="noopener noreferrer" class="card contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">github.com/indhu-123-c</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form with Honest JS Validation -->
+          <form class="card contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="fullName" placeholder="Your full name" autocomplete="name" required>
+                <span class="field-error" id="full-name-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email-address">Email Address</label>
+                <input type="email" id="email-address" name="email" placeholder="you@example.com" autocomplete="email" required>
+                <span class="field-error" id="email-address-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What would you like to discuss?" required>
+              <span class="field-error" id="subject-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message (minimum 10 characters)..." required></textarea>
+              <span class="field-error" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              Send Message
+            </button>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <span class="footer-brand">Indhu B</span>
+        <p>B.Tech Student &bull; Aspiring Software Developer</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="mailto:indhub568@gmail.com" aria-label="Email Indhu B">Email</a>
+        <a href="https://www.linkedin.com/in/indhu-b-45a64443b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/indhu-123-c" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+      </div>
+
+      <button type="button" class="btn btn-sm btn-outline" id="footer-top-btn">
+        Back to Top &uarr;
+      </button>
+    </div>
+
+    <div class="container footer-copy">
+      <p>&copy; <span id="current-year"></span> Indhu B. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Scroll back to top" title="Back to Top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Interactive Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      <span class="section-kicker" id="modal-tech-badge">Project Overview</span>
+      <h3 id="modal-title">Project Title</h3>
+      <p id="modal-summary" class="modal-summary"></p>
+      <ul id="modal-highlights" class="modal-highlights"></ul>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Vanilla JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
